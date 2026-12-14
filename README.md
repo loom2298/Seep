@@ -54,6 +54,3 @@ The game is a falling-sand cellular automaton on a 160 x 120 grid. Each soil cel
 
 ## Built with
 Python, pygame-ce and NumPy. All graphics and sound effects are generated in code, with no image or audio files.
-
-## Credits and AI disclosure
-Designed and built by [your name]. The code was written with the help of Claude (Anthropic), which I used as a coding assistant.
