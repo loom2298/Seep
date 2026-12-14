@@ -34,18 +34,18 @@ There are 5 levels, from a simple ramp to a level with both sand and clay.
 You need Python 3.10 or newer.
 
 **Mac**
-
+```
 python3 -m venv venv
 source venv/bin/activate
 pip install pygame-ce numpy
 python3 sandbox.py
-
+```
 
 **Windows**
-
+```
 pip install pygame-ce numpy
 python sandbox.py
-
+```
 
 On a MacBook, right-click (erase) is a two-finger click on the trackpad.
 
